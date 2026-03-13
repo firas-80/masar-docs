@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - مسار (Masar)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #012A7A;
+            --accent: #2196F3;
+            --bg: #f8faff;
+            --text: #333;
+        }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        h1 { color: var(--primary); }
+        h2 { color: var(--accent); margin-top: 30px; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .lang-switch {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .lang-switch a {
+            text-decoration: none;
+            color: var(--accent);
+            font-weight: bold;
+            margin: 0 10px;
+        }
+        section { margin-bottom: 40px; }
+        .en { display: none; text-align: left; }
+        .en h1, .en h2 { text-align: left; }
+        [dir="ltr"] { direction: ltr; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="lang-switch">
+        <a href="#" onclick="showAr()">العربية</a> | <a href="#" onclick="showEn()">English</a>
+    </div>
+
+    <div id="ar-content">
+        <header>
+            <h1>شروط الخدمة - تطبيق مسار (Masar)</h1>
+            <p>آخر تحديث: 13 مارس 2026</p>
+        </header>
+
+        <section>
+            <h2>1. قبول الشروط</h2>
+            <p>باستخدامك لتطبيق "مسار"، فإنك توافق على الالتزام بهذه الشروط. إذا كنت لا توافق، يرجى عدم استخدام التطبيق.</p>
+        </section>
+
+        <section>
+            <h2>2. استخدام التطبيق</h2>
+            <p>تطبيق مسار مخصص للاستخدام الشخصي لتتبع العادات. يمنع استخدام التطبيق في أي نشاط غير قانوني.</p>
+        </section>
+
+        <section>
+            <h2>3. مسؤولية البيانات</h2>
+            <p>بما أن التطبيق يعمل محلياً (Offline) وبالكامل على جهازك، فإن مسؤولية سلامة البيانات والنسخ الاحتياطي تقع بالكامل على عاتق المستخدم. نحن غير مسؤولين عن فقدان البيانات في حال ضياع الجهاز أو حذفه.</p>
+        </section>
+
+        <section>
+            <h2>4. التحديثات والميزات</h2>
+            <p>نحتفظ بالحق في تعديل أو إيقاف أي ميزة في التطبيق في أي وقت لغرض التحسين والتطوير.</p>
+        </section>
+
+        <section>
+            <h2>5. إخلاء المسؤولية</h2>
+            <p>يتم توفير التطبيق "كما هو". المطور لا يقدم أي ضمانات بشأن دقة أو موثوقية التطبيق في تحقيق أهدافك الشخصية، حيث يعتمد ذلك بالكامل على اجتهادك الشخصي.</p>
+        </section>
+
+        <section>
+            <h2>6. التعديلات على الشروط</h2>
+            <p>قد نقوم بتحديث هذه الشروط من وقت لآخر، وسيتم إخطارك بأي تغييرات جوهرية عبر تحديث هذه الصفحة.</p>
+        </section>
+    </div>
+
+    <div id="en-content" class="en" dir="ltr">
+        <header>
+            <h1>Terms of Service - Masar App</h1>
+            <p>Last Updated: March 13, 2026</p>
+        </header>
+
+        <section>
+            <h2>1. Acceptance of Terms</h2>
+            <p>By using the "Masar" application, you agree to be bound by these terms. If you do not agree, please do not use the application.</p>
+        </section>
+
+        <section>
+            <h2>2. Use of Application</h2>
+            <p>Masar is intended for personal use to track habits. Using the app for any illegal activity is prohibited.</p>
+        </section>
+
+        <section>
+            <h2>3. Data Responsibility</h2>
+            <p>Since the application works locally (Offline) and entirely on your device, the responsibility for data integrity and backups lies entirely with the user. We are not responsible for data loss in the event of device loss or deletion.</p>
+        </section>
+
+        <section>
+            <h2>4. Updates and Features</h2>
+            <p>We reserve the right to modify or discontinue any feature in the app at any time for the purpose of improvement and development.</p>
+        </section>
+
+        <section>
+            <h2>5. Disclaimer</h2>
+            <p>The application is provided "as is". The developer makes no guarantees regarding the accuracy or reliability of the application in achieving your personal goals, as it depends entirely on your personal effort.</p>
+        </section>
+
+        <section>
+            <h2>6. Changes to Terms</h2>
+            <p>We may update these terms from time to time, and you will be notified of any material changes by updating this page.</p>
+        </section>
+    </div>
+</div>
+
+<script>
+    function showAr() {
+        document.getElementById('ar-content').style.display = 'block';
+        document.getElementById('en-content').style.display = 'none';
+        document.body.dir = 'rtl';
+    }
+    function showEn() {
+        document.getElementById('ar-content').style.display = 'none';
+        document.getElementById('en-content').style.display = 'block';
+        document.body.dir = 'ltr';
+    }
+</script>
+
+</body>
+</html>
